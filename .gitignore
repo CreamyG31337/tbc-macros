@@ -10,6 +10,7 @@ private/
 *.xyz
 *.npz
 *.png
+!docs/images/*.png
 *.csv
 
 # Python
