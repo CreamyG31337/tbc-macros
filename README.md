@@ -7,6 +7,8 @@ and separate objects such as rock anchors and hoses from a rock face.
 **Status: experimental.** Each macro writes its results as new regions or inside one undoable
 transaction and checks its own work, but always try them on a copy of a project first.
 
+![TBC Macros ribbon showing Point Cloud Tools group](docs/images/ribbon.png)
+
 | Macro | What it does |
 |---|---|
 | **Scan Info** (`ScanInfo.py`) | Read-only. Lists the selected point cloud regions and their scans (point counts, scan positions, adjusted or not) and writes sampled points to `ScanInfo.csv` in the TBC export folder. |
@@ -63,6 +65,16 @@ To update, close TBC, copy the changed `.py` / `.xaml` files over and restart. T
 
 All panels show progress, stay responsive and can be cancelled; a cancelled or failed write is
 rolled back.
+
+### Command panels
+
+| Best-Fit Scans | Clean Point Cloud 3D |
+|---|---|
+| ![Best-Fit Scans panel](docs/images/best-fit-scans.png) | ![Clean Point Cloud 3D panel](docs/images/clean-cloud-3d.png) |
+
+| Separate Objects | Scan Info |
+|---|---|
+| ![Separate Objects panel](docs/images/separate-objects.png) | ![Scan Info panel](docs/images/scan-info.png) |
 
 ## Repository layout
 
